@@ -1,3 +1,6 @@
-# Welcome to the Avengers wiki!
+# Avengers repo
 
-Aqui hay mucha diversion
+Bienvenido a la wiki de los Avengers
+
+### Instalacion
+[Instalacion](Instalacion)
